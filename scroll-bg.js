@@ -7,13 +7,22 @@
     .filter(Boolean);
   if (!sections.length) return;
   var observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        var layerId = map[entry.target.id];
-        Object.values(layers).forEach(function (l) { if (l) l.classList.remove('active'); });
-        if (layers[layerId]) layers[layerId].classList.add('active');
-      }
+    var center = window.innerHeight / 2;
+    var section = entries.filter(function (entry) {
+      return entry.isIntersecting;
+    }).map(function (entry) {
+      return entry.target;
+    }).sort(function (a, b) {
+      var aBounds = a.getBoundingClientRect();
+      var bBounds = b.getBoundingClientRect();
+      return Math.abs(aBounds.top + aBounds.height / 2 - center) -
+        Math.abs(bBounds.top + bBounds.height / 2 - center);
+    })[0];
+    if (!section) return;
+    var layerId = map[section.id];
+    Object.keys(layers).forEach(function (id) {
+      if (layers[id]) layers[id].classList.toggle('active', id === layerId);
     });
-  }, { threshold: 0.35, rootMargin: '-10% 0px -10% 0px' });
+  }, { threshold: 0, rootMargin: '-45% 0px -45% 0px' });
   sections.forEach(function (sec) { observer.observe(sec); });
 })();

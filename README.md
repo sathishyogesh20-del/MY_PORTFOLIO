@@ -14,6 +14,7 @@
 +- Violet and blue theme switcher
 +- Theme preference saved with `localStorage`
 +- Animated section and card reveals
+- Section-specific backgrounds that change while scrolling
 +- Scroll progress indicator
 +- Typing animation
 +- Interactive card tilt effects
