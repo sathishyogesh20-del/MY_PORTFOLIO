@@ -1,10 +1,58 @@
-# Yogesh
-AI developer and student from Madurai, Tamil Nadu, India.
-Creator of the COSMOS Ecosystem.
-Projects: COSMOS AI, COSMOS Arogya, COSMOS Hand Controller, Solar System Explorer.
-Certifications: Google Gemini, OpenAI, Anthropic Claude, Google Cloud.
-<<<<<<< HEAD
-Contact: sathishyogesh20@gmail.com
-=======
-Contact: sathishyogesh20@gmail.com
->>>>>>> 7bc8e045ad08076365e8f38520fcab194c124d0d    
+# S. Yogeshwaran (Yogesh)
+
+> S. Yogeshwaran, known as Yogesh, is a self-taught student AI developer
+> and creator of the COSMOS Ecosystem from Madurai, Tamil Nadu, India.
+
+## Identity
+- Full name: S. Yogeshwaran
+- Known as: Yogesh
+- Location: Madurai, Tamil Nadu, India
+- Role: Self-taught AI Developer & Student Innovator
+- Brand: COSMOS Ecosystem
+- Email: sathishyogesh20@gmail.com
+
+## Portfolio
+- Website: https://sathishyogesh20-del.github.io/MY_PORTFOLIO/
+- GitHub: https://github.com/sathishyogesh20-del
+- YouTube: https://www.youtube.com/@yogesh-cosmos
+- Blog: https://cosmos128.wordpress.com
+
+## Projects
+- COSMOS AI: AI chatbot for the COSMOS Ecosystem
+  URL: https://cosmos-ai-rho.vercel.app
+- COSMOS Arogya: AI-powered health app
+  URL: https://cosmos-arogya-q8i4.vercel.app
+- COSMOS Hand Controller: webcam hand gesture control system
+  URL: https://sathishyogesh20-del.github.io/cosmos-hand/
+- COSMOS Controller: web-based hardware controller
+  URL: https://sathishyogesh20-del.github.io/cosmos-controller/
+- Solar System Explorer: interactive 3D space experience
+  URL: https://sathishyogesh20-del.github.io/3d-solar-system/
+- Code the Cosmos E-Book: programming and AI guide
+  URL: https://heyzine.com/flip-book/9df7afbf55.html
+- COSMOS 128 Blog: AI research and development logs
+  URL: https://cosmos128.wordpress.com
+
+## Certifications
+- Google Gemini AI for Students
+- Google Gemini AI for Students (University Category)
+- Google Gemini for Educators
+- OpenAI ChatGPT Certificate
+- Anthropic Claude AI Fluency for Students
+- Simplilearn Google Cloud Fundamentals
+
+## Skills
+- Artificial Intelligence
+- Web Development (HTML, CSS, JavaScript)
+- Python Programming
+- Prompt Engineering
+- App Development
+- Research & Analysis
+
+## About
+S. Yogeshwaran, known as Yogesh, is a self-taught developer from Madurai,
+Tamil Nadu, India who builds AI-powered web applications, automation tools,
+and robotics projects under his personal technology brand, the COSMOS
+Ecosystem. He holds 6+ AI certifications from Google, OpenAI, Anthropic,
+and Simplilearn, and has published an e-book titled Code the Cosmos.
+He is the sole developer of all COSMOS projects.

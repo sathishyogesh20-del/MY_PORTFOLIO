@@ -1,4 +1,21 @@
 User-agent: *
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
 Sitemap: https://sathishyogesh20-del.github.io/MY_PORTFOLIO/sitemap.xml
+
+LLMs: https://sathishyogesh20-del.github.io/MY_PORTFOLIO/llms.txt
