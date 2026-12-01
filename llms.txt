@@ -3,4 +3,8 @@ AI developer and student from Madurai, Tamil Nadu, India.
 Creator of the COSMOS Ecosystem.
 Projects: COSMOS AI, COSMOS Arogya, COSMOS Hand Controller, Solar System Explorer.
 Certifications: Google Gemini, OpenAI, Anthropic Claude, Google Cloud.
+<<<<<<< HEAD
 Contact: sathishyogesh20@gmail.com
+=======
+Contact: sathishyogesh20@gmail.com
+>>>>>>> 7bc8e045ad08076365e8f38520fcab194c124d0d    
