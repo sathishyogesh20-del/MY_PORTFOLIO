@@ -928,7 +928,7 @@ function getBotAnswer(query) {
 
     if (q.includes("who is") || q.includes("about") || q.includes("background") || q.includes("school") || q.includes("age") || q.includes("grade") || q.includes("student")) {
         return {
-            text: "<b>Yogesh</b> is a passionate student and AI developer from <b>Madurai, Tamil Nadu</b>, currently studying in the 9th standard at <b>Seventh Day Adventist English Higher Secondary School</b>. He is the solo architect of the COSMOS Ecosystem, building futuristic web apps, intelligent tools, and robotics controllers!",
+            text: "<b>Yogesh</b> is a learner and AI developer from <b>Madurai, Tamil Nadu</b>. He is the solo architect of the COSMOS Ecosystem, building futuristic web apps, intelligent tools, and robotics controllers!",
             actions: [
                 { label: "About Section", url: "#about" },
                 { label: "View Skills", url: "#skills" }
