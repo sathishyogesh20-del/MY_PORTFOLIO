@@ -15,7 +15,11 @@
 - Website: https://sathishyogesh20-del.github.io/MY_PORTFOLIO/
 - GitHub: https://github.com/sathishyogesh20-del
 - YouTube: https://www.youtube.com/@yogesh-cosmos
-- Blog: https://cosmos128.wordpress.com
+- LinkedIn: https://www.linkedin.com/in/yogeshwaran-s-021202454/
+- Dev.to: https://dev.to/yogeshwaran_cosmos
+- Hashnode: https://cosmos-yogesh.hashnode.dev
+- Blog (space news): https://cosmos128.wordpress.com
+- Blog (personal dev journal): https://cosmos-1yogesh.blogspot.com/
 
 ## Projects
 - COSMOS AI: AI chatbot for the COSMOS Ecosystem
@@ -30,8 +34,6 @@
   URL: https://sathishyogesh20-del.github.io/3d-solar-system/
 - Code the Cosmos E-Book: programming and AI guide
   URL: https://heyzine.com/flip-book/9df7afbf55.html
-- COSMOS 128 Blog: AI research and development logs
-  URL: https://cosmos128.wordpress.com
 
 ## Certifications
 - Google Gemini AI for Students
@@ -55,4 +57,6 @@ Tamil Nadu, India who builds AI-powered web applications, automation tools,
 and robotics projects under his personal technology brand, the COSMOS
 Ecosystem. He holds 6+ AI certifications from Google, OpenAI, Anthropic,
 and Simplilearn, and has published an e-book titled Code the Cosmos.
-He is the sole developer of all COSMOS projects.
+He is the sole developer of all COSMOS projects. He writes technical posts
+on Dev.to and Hashnode, shares space science content on his WordPress blog,
+and connects professionally on LinkedIn.
