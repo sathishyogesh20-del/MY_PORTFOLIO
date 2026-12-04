@@ -125,8 +125,8 @@ Have a project idea or question? Reach out through the [contact form](https://sa
 
 ---
 
-<<<<<<< HEAD
+
 *Built and maintained by S. Yogeshwaran (Yogesh), 2026.*
 =======
-*Built and maintained by S. Yogeshwaran (Yogesh), 2026.*
->>>>>>> 4fd7b411bffcb96fecc309e53916abbf28b04c76
+
+
